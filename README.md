@@ -4,3 +4,4 @@ This software aims at helping teachers and students in different works at the un
 1. Course Registration.
 2. Exam Fee
 3. Salary 
+4. Hall Allotment
